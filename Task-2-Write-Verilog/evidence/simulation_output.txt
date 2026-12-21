@@ -18,7 +18,7 @@ T16 | 1| 1 | 1 | 1 | 0 | 0 | PASS
 ----------------------------------------
 TOTAL PASS = 16
 TOTAL FAIL = 0
-testbench.sv:56: $finish called at 160 (1s)
+
 
 
 
